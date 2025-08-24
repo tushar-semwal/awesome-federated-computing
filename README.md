@@ -32,6 +32,7 @@ A collection of research papers, codes, tutorials and blogs on ML carried out in
 * [Federated Learning for Wake Word Detection](https://medium.com/snips-ai/federated-learning-for-wake-word-detection-c8b8c5cdd2c5)
 
 ## Survey Papers
+* [Privacy Computing Meets Metaverse: Necessity, Taxonomy and Challenges](https://arxiv.org/abs/2304.11643), Ad Hoc Networks 2024 [[code](https://github.com/6lyc/Awesome-Privacy-Computing-in-Metaverse?tab=readme-ov-file)] ![alt text](https://github.com/tushar-semwal/awesome-federated-computing/blob/master/imgs/github-logo-16px.png) 
 * [Towards Efficient Synchronous Federated Training: A Survey on System Optimization Strategies](https://ieeexplore.ieee.org/document/9780218), IEEE TBD 2022
 * [Survey of Personalization Techniques for Federated Learning](https://arxiv.org/pdf/2003.08673.pdf), preprint 2020
 * [Advances and Open Problems in Federated Learning](https://hal.inria.fr/hal-02406503/document), HAL-Inria 2019
@@ -42,6 +43,9 @@ A collection of research papers, codes, tutorials and blogs on ML carried out in
 * [Convergence of Edge Computing and Deep Learning: A Comprehensive Survey](https://arxiv.org/pdf/1907.08349.pdf), preprint, 2019
   
 ## Research Papers
+
+### 2025
+* [Clients Collaborate: Flexible Differentially Private Federated Learning with Guaranteed Improvement of Utility-Privacy Trade-off](https://arxiv.org/abs/2402.07002), ICML 2025 [[code](https://github.com/6lyc/FedCEO_Collaborate-with-Each-Other)] ![alt text](https://github.com/tushar-semwal/awesome-federated-computing/blob/master/imgs/github-logo-16px.png)
 
 ### 2022
 * [Pisces: Efficient Federated Learning via Guided Asynchronous Training](https://dl.acm.org/doi/abs/10.1145/3542929.3563463), ACM SoCC 2022
