@@ -151,6 +151,7 @@ A collection of research papers, codes, tutorials and blogs on ML carried out in
 * [Paddle Federated Learning](https://github.com/PaddlePaddle/PaddleFL) - Federated Deep Learning in PaddlePaddle.
 * [Flower](https://flower.dev/) - A friendly federated learning research framework.
 * [OpenFL](https://github.com/intel/openfl) - An open-source framework for Federated Learning on top of TF/PyTorch/etc. 
+* [FLIP](https://github.com/londonaicentre/FLIP) - Federated Learning Interoperability Platform for training and evaluating medical imaging AI models across hospitals, with NVIDIA FLARE and Flower backends.
 
 ## Tutorials
 * [Flower](https://flower.dev/docs/example_walkthrough_pytorch_mnist.html)
